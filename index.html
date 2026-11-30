@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Informe Gerencial — Seguimiento Tres Segmentos · Avance Noviembre 2026 (corte 25 Nov)</title>
+<title>Informe Gerencial — Seguimiento Tres Segmentos · Avance Noviembre 2026 (corte 30 Nov)</title>
 <script>
 /* Apache ECharts 5.4.3 (Apache-2.0) incrustado para no depender de CDN externos */
 
@@ -81,7 +81,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
   .main{padding:20px 28px;max-width:1400px;margin:0 auto;}
   .kpi-section{margin-bottom:24px;}
   .kpi-title{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin-bottom:12px;}
-  .kpi-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;}
+  .kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;}
   @media(max-width:900px){.kpi-grid{grid-template-columns:repeat(2,1fr);}}
   .kpi-card{border:1px solid var(--border);border-radius:10px;padding:18px 20px;border-left-width:4px;}
   .kpi-card.blue{background:transparent;border-left-color:var(--accent);}
@@ -164,10 +164,10 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
 <div class="header">
   <div>
     <div style="font-size:18px;font-weight:800;color:#fff;" data-i18n="hdrTitle">📊 Informe Gerencial de Seguimiento</div>
-    <div class="subtitle" data-i18n="hdrSub">Tres Segmentos · Cartera Vencida &amp; Actividades · Avance de Noviembre 2026 (01–25 Nov)</div>
+    <div class="subtitle" data-i18n="hdrSub">Tres Segmentos · Cartera Vencida &amp; Actividades · Avance de Noviembre 2026 (01–30 Nov)</div>
   </div>
   <div style="display:flex;align-items:center;gap:12px;">
-    <div class="badge" data-i18n="badge">Corte 25 Nov 2026</div>
+    <div class="badge" data-i18n="badge">Corte 30 Nov 2026 (11:00 am)</div>
     <div class="lang-switch" role="group" aria-label="Language / Idioma">
       <button type="button" id="lang-es" class="active" onclick="setLang('es')" title="Español">ES</button>
       <button type="button" id="lang-en" onclick="setLang('en')" title="English">EN</button>
@@ -197,7 +197,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
 <div class="main">
 
   <div class="kpi-section">
-    <div class="kpi-title" data-i18n="kpiTitle">Resumen Consolidado — Avance de Noviembre 2026 (corte 25 Nov)</div>
+    <div class="kpi-title" data-i18n="kpiTitle">Resumen Consolidado — Avance de Noviembre 2026 (corte 30 Nov)</div>
     <div class="kpi-grid">
       <div class="kpi-card blue">
         <div class="kpi-label" data-i18n="kpiCli">Clientes Totales</div>
@@ -209,13 +209,8 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
         <div class="kpi-value" id="kpi-cvp1">—</div>
         <div class="kpi-sub" id="kpi-sub-cvp1">Cartera proyectada inicio período</div>
       </div>
-      <div class="kpi-card blue" style="background:transparent;border-left-color:#398EF4;">
-        <div class="kpi-label" style="color:#1a5c9e;" data-i18n="kpiCvp18">CVP al 18 Nov</div>
-        <div class="kpi-value" id="kpi-cvp18" style="color:#1a5c9e;">—</div>
-        <div class="kpi-sub" data-i18n="kpiCvp18Sub">Cartera proyectada a mitad de período</div>
-      </div>
       <div class="kpi-card purple">
-        <div class="kpi-label" data-i18n="kpiCvp">CVP al 25 Nov</div>
+        <div class="kpi-label" data-i18n="kpiCvp">CVP al 30 Nov</div>
         <div class="kpi-value" id="kpi-cvp">—</div>
         <div class="kpi-sub" data-i18n="kpiCvpSub">Cartera proyectada al corte</div>
       </div>
@@ -227,7 +222,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
       <div class="kpi-card red" id="kpi-card-cumpl">
         <div class="kpi-label" data-i18n="kpiCumpl">Cumplimiento Pronóstico</div>
         <div class="kpi-value" id="kpi-pendiente">—</div>
-        <div class="kpi-sub" data-i18n="kpiCumplSub">Pronóstico ÷ CVP al 25 Nov</div>
+        <div class="kpi-sub" data-i18n="kpiCumplSub">Pronóstico ÷ CVP al 30 Nov</div>
       </div>
     </div>
     <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--muted);">
@@ -242,7 +237,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
   <div class="section">
     <div class="section-header"><div class="section-title" data-i18n="secCump">🎯 Porcentaje de cumplimiento</div></div>
     <div class="card">
-      <div class="card-title"><span class="dot" style="background:#8DB8F2"></span> <span data-i18n="cumpTitle">Porcentaje de cumplimiento</span> <span style="font-size:11px;color:var(--muted);font-weight:400;" data-i18n="cumpNote">· Pronóstico ÷ CVP al 25 Nov · avance al corte del 25 de noviembre de 2026</span></div>
+      <div class="card-title"><span class="dot" style="background:#8DB8F2"></span> <span data-i18n="cumpTitle">Porcentaje de cumplimiento</span> <span style="font-size:11px;color:var(--muted);font-weight:400;" data-i18n="cumpNote">· Pronóstico ÷ CVP al 30 Nov · avance al corte del 30 de noviembre de 2026</span></div>
       <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#f4f7ff;border:1.5px solid #8DB8F2;border-left:6px solid #3B6FD4;border-radius:10px;padding:14px 20px;margin-bottom:18px;">
         <div style="min-width:170px;">
           <div style="font-size:11px;font-weight:800;color:#3B6FD4;text-transform:uppercase;letter-spacing:.6px;" data-i18n="cumpTotal">Cumplimiento Total General</div>
@@ -277,7 +272,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
     </div>
     <div class="grid-2">
       <div class="card">
-        <div class="card-title"><span class="dot" style="background:#0000B3"></span> <span data-i18n="trendTitle">Tendencia Semanal de Actividades</span> <span style="font-size:11px;color:var(--muted);font-weight:400;" data-i18n="trendNote">· 4 semanas · 01-25 Nov (semana 4 parcial)</span></div>
+        <div class="card-title"><span class="dot" style="background:#0000B3"></span> <span data-i18n="trendTitle">Tendencia Semanal de Actividades</span> <span style="font-size:11px;color:var(--muted);font-weight:400;" data-i18n="trendNote">· 4 semanas · 01-30 Nov (semana 4 parcial)</span></div>
         <div class="chart-container chart-lg" id="chart-tendencia"></div>
       </div>
       <div class="card">
@@ -325,7 +320,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
               <th colspan="2" class="num" style="text-align:center;background:#fff5d6;color:#996600;border-bottom:1px solid #ffd980;" data-i18n="thCc">Ct.Comercial</th>
               <th colspan="6" class="num" style="text-align:center;background:#f0edff;color:#6a2fcf;border-bottom:1px solid #c9bef5;" data-i18n="thCte">Contacto Cliente</th>
               <th rowspan="2" class="num" style="background:#e6e6ff;color:#0000B3;font-weight:800;" data-i18n="thTotAct">Total Act.</th>
-              <th rowspan="2" class="num" data-i18n="thCvp">CVP 25Nov</th>
+              <th rowspan="2" class="num" data-i18n="thCvp">CVP 30Nov</th>
               <th rowspan="2" class="num" data-i18n="thPron">Pronóst.</th>
               <th rowspan="2" class="num" style="background:#fde8ea;color:#F22331;" data-i18n="thAv">%Av.Pron</th>
               <th rowspan="2" class="num" style="background:#e6e6ff;color:#0000B3;font-weight:800;" data-i18n="thPond">Ponderado</th>
@@ -363,11 +358,11 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
   </div>
 
   <div class="card" style="font-size:12px;color:var(--muted);line-height:1.6;">
-    <div class="card-title" data-i18n="notesTitle">ℹ️ Notas de datos · Avance de Noviembre 2026 (corte 25 Nov)</div>
+    <div class="card-title" data-i18n="notesTitle">ℹ️ Notas de datos · Avance de Noviembre 2026 (corte 30 Nov)</div>
     <ul style="padding-left:18px;">
-      <li data-i18n="note1">Seguimiento correspondiente únicamente al mes de noviembre de 2026 (01–25 Nov); la semana 4 (22–25 Nov) es parcial.</li>
+      <li data-i18n="note1">Seguimiento correspondiente únicamente al mes de noviembre de 2026 (01–30 Nov); la semana 4 (22–30 Nov) es parcial.</li>
       <li data-i18n="note3">Ranking de ADCAR = ponderado: 20% Est.Cta/Sem + 20% Prom.Pago + 20% Ct.Comercial + 20% Contacto Cliente (cada uno en relación con la cantidad de clientes, con tope de 100%) + 20% %Av.Pron (Pronóstico).</li>
-      <li data-i18n="note2">Cumplimiento = Pronóstico ÷ CVP al 25 Nov (el Excel de noviembre no incluye una columna «CV Noviembre»).</li>
+      <li data-i18n="note2">Cumplimiento = Pronóstico ÷ CVP al 30 Nov (el Excel de noviembre no incluye una columna «CV Noviembre»).</li>
     </ul>
   </div>
 
@@ -376,54 +371,54 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
 <script>
 // ===================== DATA =====================
 const RAW_DATA = [
-  // ── CONSTRUCCIÓN (18 ADCARs) ──
-  {adcar:"Alejandra Arias Matiz", seg:"Construccion", dir:"Centro-Sur", cli:36, ec:41, pp:60, cc:62, wa:79, correo:67, llamada:0, teams:0, cvp1:null, cvp18:20104513.86, cvp:17719813.53, pron:7516171.65, tot:371, s1:206, s2:148, s3:15, s4:2},
-  {adcar:"Angela Yazmin Melo Zipacon", seg:"Construccion", dir:"Centro-Sur", cli:60, ec:167, pp:44, cc:26, wa:69, correo:58, llamada:10, teams:0, cvp1:null, cvp18:13472565.64, cvp:6549029.83, pron:2100031.36, tot:549, s1:177, s2:132, s3:149, s4:91},
-  {adcar:"David Reyes Molina", seg:"Construccion", dir:"Centro-Sur", cli:38, ec:5, pp:0, cc:0, wa:0, correo:0, llamada:0, teams:0, cvp1:23379927.49, cvp18:16209707.62, cvp:12695198.58, pron:1237645.43, tot:64, s1:3, s2:17, s3:24, s4:20},
-  {adcar:"Francisco Javier Rojas Rojas", seg:"Construccion", dir:"Centro-Sur", cli:31, ec:82, pp:26, cc:33, wa:65, correo:4, llamada:0, teams:0, cvp1:null, cvp18:12420521.64, cvp:10104321.31, pron:2319315.20, tot:295, s1:132, s2:74, s3:57, s4:32},
-  {adcar:"Yessica del Carmen Perez Martinez", seg:"Construccion", dir:"Centro-Sur", cli:24, ec:40, pp:11, cc:100, wa:17, correo:109, llamada:5, teams:3, cvp1:null, cvp18:7380596.70, cvp:3622996.54, pron:1512796.20, tot:262, s1:202, s2:5, s3:29, s4:26},
-  {adcar:"Brigitte Tatiana Rodriguez Gaona", seg:"Construccion", dir:"Norte-Bajio", cli:39, ec:123, pp:13, cc:40, wa:49, correo:46, llamada:0, teams:2, cvp1:null, cvp18:5640106.23, cvp:3711146.24, pron:700359.31, tot:379, s1:94, s2:137, s3:101, s4:47},
-  {adcar:"Cindy Yohana Muñoz Mora", seg:"Construccion", dir:"Norte-Bajio", cli:54, ec:130, pp:45, cc:61, wa:68, correo:22, llamada:29, teams:3, cvp1:null, cvp18:14642247.12, cvp:10473284.37, pron:5147772.19, tot:490, s1:200, s2:155, s3:97, s4:38},
-  {adcar:"Daniel Sebastian Reina Garzón", seg:"Construccion", dir:"Norte-Bajio", cli:37, ec:127, pp:33, cc:35, wa:58, correo:32, llamada:0, teams:6, cvp1:null, cvp18:9178874.45, cvp:5699465.30, pron:2346339.78, tot:443, s1:131, s2:154, s3:113, s4:45},
-  {adcar:"Joshua Asmed Manrique Cortés", seg:"Construccion", dir:"Norte-Bajio", cli:36, ec:53, pp:28, cc:25, wa:58, correo:8, llamada:0, teams:1, cvp1:null, cvp18:9023190.35, cvp:8467317.42, pron:2377218.84, tot:272, s1:70, s2:103, s3:68, s4:31},
-  {adcar:"Karen Tatiana Izquierdo Delgado", seg:"Construccion", dir:"Norte-Bajio", cli:27, ec:89, pp:28, cc:19, wa:58, correo:19, llamada:0, teams:0, cvp1:null, cvp18:11771080.87, cvp:7003630.39, pron:4494555.39, tot:283, s1:89, s2:98, s3:62, s4:34},
-  {adcar:"Miguel Santiago Tapia Julio", seg:"Construccion", dir:"Norte-Bajio", cli:24, ec:66, pp:32, cc:57, wa:82, correo:39, llamada:64, teams:0, cvp1:null, cvp18:14298470.79, cvp:12790555.55, pron:0, tot:469, s1:196, s2:101, s3:114, s4:58},
-  {adcar:"Adolfo Mendez Meza", seg:"Construccion", dir:"Pacifico", cli:53, ec:128, pp:23, cc:41, wa:54, correo:25, llamada:0, teams:3, cvp1:null, cvp18:21334331.77, cvp:10818468.26, pron:3279682.62, tot:425, s1:99, s2:157, s3:111, s4:58},
-  {adcar:"Andrea Stefania Ospina Soto", seg:"Construccion", dir:"Pacifico", cli:33, ec:105, pp:65, cc:23, wa:86, correo:43, llamada:2, teams:0, cvp1:null, cvp18:20640646.61, cvp:14913035.85, pron:1366976.15, tot:523, s1:171, s2:145, s3:164, s4:43},
-  {adcar:"Daniel Steven Perez Quinche", seg:"Construccion", dir:"Pacifico", cli:31, ec:72, pp:35, cc:63, wa:67, correo:14, llamada:19, teams:7, cvp1:null, cvp18:6035316.31, cvp:4201962.09, pron:1285258.58, tot:377, s1:69, s2:141, s3:104, s4:63},
-  {adcar:"Haimer Alexander Herrera Holguin", seg:"Construccion", dir:"Pacifico", cli:29, ec:96, pp:45, cc:82, wa:95, correo:47, llamada:21, teams:39, cvp1:null, cvp18:16579884.56, cvp:13704479.47, pron:5783052.88, tot:566, s1:31, s2:314, s3:179, s4:42},
-  {adcar:"Karen Tatiana Aldana Veloza", seg:"Construccion", dir:"Pacifico", cli:39, ec:94, pp:32, cc:24, wa:47, correo:18, llamada:0, teams:2, cvp1:null, cvp18:14364232.08, cvp:11017638.78, pron:1294023.17, tot:271, s1:62, s2:56, s3:98, s4:55},
-  {adcar:"Valentina Olarte Moreno", seg:"Construccion", dir:"Pacifico", cli:40, ec:99, pp:35, cc:45, wa:43, correo:75, llamada:12, teams:1, cvp1:null, cvp18:12548195.51, cvp:8691193.48, pron:2784685.42, tot:459, s1:94, s2:143, s3:131, s4:91},
-  {adcar:"Yeimy Carolina Garzon Vargas", seg:"Construccion", dir:"Pacifico", cli:56, ec:109, pp:40, cc:18, wa:17, correo:13, llamada:45, teams:0, cvp1:null, cvp18:9257996.82, cvp:6244973.15, pron:1683177.95, tot:450, s1:56, s2:108, s3:213, s4:73},
-  // ── DISTRIBUCIÓN (16 ADCARs) ──
-  {adcar:"Heidy Melo", seg:"Distribucion", dir:"Centro-Sur", cli:83, ec:4, pp:91, cc:13, wa:19, correo:0, llamada:0, teams:0, cvp1:67747061.72, cvp18:52089772.15, cvp:27055407.24, pron:0, tot:256, s1:10, s2:172, s3:60, s4:14},
-  {adcar:"Maria Camila Garzon Florez", seg:"Distribucion", dir:"Centro-Sur", cli:71, ec:2, pp:1, cc:5, wa:3, correo:7, llamada:1, teams:1, cvp1:65989372.40, cvp18:62690169.64, cvp:21689263.39, pron:166350.96, tot:90, s1:66, s2:0, s3:0, s4:24},
-  {adcar:"Luis Gregorio Guasca", seg:"Distribucion", dir:"Centro-Sur", cli:78, ec:10, pp:32, cc:21, wa:33, correo:18, llamada:0, teams:2, cvp1:58081015.08, cvp18:68650128.91, cvp:16277205.56, pron:0, tot:231, s1:22, s2:91, s3:78, s4:40},
-  {adcar:"Geraldine Triana Morera", seg:"Distribucion", dir:"Centro-Sur", cli:126, ec:1, pp:22, cc:17, wa:38, correo:9, llamada:12, teams:2, cvp1:74151404.71, cvp18:51759341.30, cvp:18432109.06, pron:0, tot:310, s1:61, s2:110, s3:73, s4:66},
-  {adcar:"Lorena Gallo", seg:"Distribucion", dir:"Norte-Bajio", cli:79, ec:42, pp:60, cc:134, wa:126, correo:35, llamada:1, teams:29, cvp1:59401462.34, cvp18:61949827.65, cvp:15960811.35, pron:0, tot:776, s1:161, s2:266, s3:225, s4:124},
-  {adcar:"Viviana Chocue Romero", seg:"Distribucion", dir:"Norte-Bajio", cli:42, ec:0, pp:1, cc:17, wa:205, correo:58, llamada:5, teams:64, cvp1:21919689.55, cvp18:14807673.72, cvp:21522368.27, pron:0, tot:831, s1:152, s2:267, s3:315, s4:97},
-  {adcar:"Yenifer Yulied Zamora Ortegon", seg:"Distribucion", dir:"Norte-Bajio", cli:68, ec:2, pp:15, cc:185, wa:87, correo:82, llamada:8, teams:54, cvp1:49924615.52, cvp18:34232355.82, cvp:15541549.73, pron:1000000.00, tot:603, s1:122, s2:184, s3:164, s4:133},
-  {adcar:"Cristian Felipe Sierra Pena", seg:"Distribucion", dir:"Norte-Bajio", cli:59, ec:1, pp:4, cc:44, wa:35, correo:8, llamada:2, teams:14, cvp1:56177321.23, cvp18:36346835.22, cvp:8320181.27, pron:0, tot:243, s1:54, s2:66, s3:80, s4:43},
-  {adcar:"Andrea Saenz", seg:"Distribucion", dir:"Norte-Bajio", cli:54, ec:4, pp:14, cc:73, wa:22, correo:53, llamada:2, teams:11, cvp1:34099335.55, cvp18:26325072.20, cvp:26892821.22, pron:381865.30, tot:281, s1:104, s2:71, s3:65, s4:41},
-  {adcar:"Maria Del Pilar Cardenas", seg:"Distribucion", dir:"Pacifico", cli:25, ec:0, pp:1, cc:18, wa:1, correo:0, llamada:0, teams:0, cvp1:17293004.96, cvp18:23088068.41, cvp:33975693.49, pron:0, tot:108, s1:13, s2:59, s3:35, s4:1},
-  {adcar:"Yeimy Patricia Villamil Sanchez", seg:"Distribucion", dir:"Pacifico", cli:55, ec:6, pp:42, cc:122, wa:33, correo:72, llamada:20, teams:12, cvp1:31885651.33, cvp18:16898072.18, cvp:27982387.07, pron:3755698.22, tot:505, s1:167, s2:159, s3:107, s4:72},
-  {adcar:"Lineth Alba", seg:"Distribucion", dir:"Pacifico", cli:47, ec:2, pp:37, cc:63, wa:78, correo:20, llamada:2, teams:26, cvp1:43900371.58, cvp18:33542415.60, cvp:15423708.78, pron:2200000, tot:398, s1:66, s2:154, s3:109, s4:69},
-  {adcar:"Cristian Felipe Sierra Pena", seg:"Distribucion", dir:"Pacifico", cli:80, ec:1, pp:4, cc:44, wa:35, correo:8, llamada:2, teams:14, cvp1:78468394.79, cvp18:72795823.73, cvp:4674595.19, pron:0, tot:243, s1:54, s2:66, s3:80, s4:43},
-  {adcar:"David Buitrago", seg:"Distribucion", dir:"Pacifico", cli:27, ec:1, pp:1, cc:4, wa:8, correo:1, llamada:0, teams:0, cvp1:18029669.50, cvp18:10195174.29, cvp:7996088.57, pron:0, tot:94, s1:18, s2:28, s3:44, s4:4},
-  {adcar:"Ronald Ospina", seg:"Distribucion", dir:"Pacifico", cli:57, ec:15, pp:21, cc:14, wa:15, correo:3, llamada:21, teams:15, cvp1:32780903.24, cvp18:20876896.93, cvp:5146310.79, pron:0, tot:256, s1:80, s2:87, s3:71, s4:18},
-  {adcar:"Stefany Garcia Rocha", seg:"Distribucion", dir:"Pacifico", cli:121, ec:16, pp:12, cc:45, wa:19, correo:6, llamada:2, teams:15, cvp1:76356388.27, cvp18:87379048, cvp:7142857.58, pron:0, tot:214, s1:41, s2:64, s3:31, s4:78},
-  // ── INDUSTRIAL Y TRANSFORMACIÓN (6 ADCARs) ──
-  {adcar:"Paola Orjuela", seg:"IndustrialTransformacion", dir:"Centro-Sur", cli:41, ec:27, pp:15, cc:4, wa:21, correo:2, llamada:9, teams:0, cvp1:60289704.60, cvp18:45739377.86, cvp:12650100.55, pron:2325152.05, tot:246, s1:39, s2:36, s3:120, s4:51},
-  {adcar:"Jose Sepulveda", seg:"IndustrialTransformacion", dir:"Centro-Sur", cli:72, ec:6, pp:58, cc:29, wa:27, correo:46, llamada:2, teams:19, cvp1:53353595.16, cvp18:24204735.13, cvp:23174841.68, pron:2382416.54, tot:416, s1:48, s2:268, s3:55, s4:45},
-  {adcar:"Daniel Taborda", seg:"IndustrialTransformacion", dir:"Norte-Bajio", cli:47, ec:0, pp:2, cc:70, wa:3, correo:50, llamada:0, teams:22, cvp1:55749260.78, cvp18:54555681.43, cvp:22553981.50, pron:2950000, tot:181, s1:43, s2:85, s3:34, s4:19},
-  {adcar:"Jean Carlos Onate", seg:"IndustrialTransformacion", dir:"Norte-Bajio", cli:48, ec:4, pp:7, cc:97, wa:32, correo:57, llamada:5, teams:4, cvp1:46372871.55, cvp18:43243674.94, cvp:9665733.41, pron:1621911.09, tot:307, s1:73, s2:93, s3:111, s4:30},
-  {adcar:"Omar Fabio Sanchez Cabezas", seg:"IndustrialTransformacion", dir:"Pacifico", cli:39, ec:1, pp:10, cc:74, wa:14, correo:51, llamada:16, teams:20, cvp1:48836795.35, cvp18:34425550.32, cvp:10970941.68, pron:4051911.09, tot:507, s1:140, s2:150, s3:148, s4:69},
-  {adcar:"Marlon Jayr Serrano Montanez", seg:"IndustrialTransformacion", dir:"Pacifico", cli:42, ec:1, pp:0, cc:160, wa:108, correo:15, llamada:0, teams:51, cvp1:36562817.92, cvp18:32096772.92, cvp:12690405.48, pron:1000000.06, tot:659, s1:183, s2:235, s3:152, s4:89}
+  // ── CONSTRUCCIÓN (18 filas) ──
+  {adcar:"Alejandra Arias Matiz", seg:"Construccion", dir:"Centro-Sur", cli:36, ec:47, pp:71, cc:73, wa:79, correo:67, llamada:0, teams:0, cvp1:28981077.78, cvp:11570297.62, pron:7516171.65, tot:439, s1:206, s2:148, s3:15, s4:70},
+  {adcar:"Angela Yazmin Melo Zipacon", seg:"Construccion", dir:"Centro-Sur", cli:60, ec:179, pp:44, cc:28, wa:69, correo:58, llamada:10, teams:0, cvp1:21960158.36, cvp:5351349.17, pron:2100031.36, tot:643, s1:177, s2:132, s3:149, s4:185},
+  {adcar:"David Reyes Molina", seg:"Construccion", dir:"Centro-Sur", cli:38, ec:5, pp:0, cc:0, wa:0, correo:0, llamada:0, teams:0, cvp1:23379927.49, cvp:8563766.43, pron:1237645.43, tot:86, s1:3, s2:17, s3:24, s4:42},
+  {adcar:"Francisco Javier Rojas Rojas", seg:"Construccion", dir:"Centro-Sur", cli:31, ec:92, pp:26, cc:36, wa:65, correo:4, llamada:0, teams:0, cvp1:23540295.76, cvp:5880264.44, pron:2319315.2, tot:345, s1:132, s2:74, s3:57, s4:82},
+  {adcar:"Yessica del Carmen Perez Martinez", seg:"Construccion", dir:"Centro-Sur", cli:24, ec:42, pp:12, cc:100, wa:17, correo:109, llamada:5, teams:3, cvp1:10415489.83, cvp:2991463.48, pron:1512796.2, tot:277, s1:202, s2:5, s3:29, s4:41},
+  {adcar:"Brigitte Tatiana Rodriguez Gaona", seg:"Construccion", dir:"Norte-Bajio", cli:39, ec:131, pp:15, cc:52, wa:49, correo:46, llamada:0, teams:2, cvp1:12703325.1, cvp:2045456.15, pron:700359.31, tot:462, s1:94, s2:137, s3:101, s4:130},
+  {adcar:"Cindy Yohana Muñoz Mora", seg:"Construccion", dir:"Norte-Bajio", cli:54, ec:173, pp:63, cc:70, wa:68, correo:22, llamada:29, teams:3, cvp1:19281468.91, cvp:7008868.32, pron:5147772.19, tot:661, s1:200, s2:155, s3:97, s4:209},
+  {adcar:"Daniel Sebastian Reina Garzón", seg:"Construccion", dir:"Norte-Bajio", cli:37, ec:163, pp:33, cc:38, wa:58, correo:32, llamada:0, teams:6, cvp1:19607910.58, cvp:2878009.44, pron:2346339.78, tot:529, s1:131, s2:154, s3:113, s4:131},
+  {adcar:"Joshua Asmed Manrique Cortés", seg:"Construccion", dir:"Norte-Bajio", cli:36, ec:55, pp:33, cc:28, wa:58, correo:8, llamada:0, teams:1, cvp1:13953602.32, cvp:5034915.46, pron:2377218.84, tot:306, s1:70, s2:103, s3:68, s4:65},
+  {adcar:"Karen Tatiana Izquierdo Delgado", seg:"Construccion", dir:"Norte-Bajio", cli:27, ec:101, pp:34, cc:31, wa:58, correo:19, llamada:0, teams:0, cvp1:19344484.51, cvp:1897392.63, pron:4494555.39, tot:360, s1:89, s2:98, s3:62, s4:111},
+  {adcar:"Miguel Santiago Tapia Julio", seg:"Construccion", dir:"Norte-Bajio", cli:24, ec:71, pp:35, cc:68, wa:82, correo:39, llamada:64, teams:0, cvp1:23777673.39, cvp:6283641.06, pron:0, tot:526, s1:196, s2:101, s3:114, s4:115},
+  {adcar:"Adolfo Mendez Meza", seg:"Construccion", dir:"Pacifico", cli:53, ec:131, pp:29, cc:53, wa:54, correo:25, llamada:0, teams:3, cvp1:40416122.03, cvp:7946315.46, pron:3279682.62, tot:477, s1:99, s2:157, s3:111, s4:110},
+  {adcar:"Andrea Stefania Ospina Soto", seg:"Construccion", dir:"Pacifico", cli:33, ec:121, pp:73, cc:39, wa:86, correo:43, llamada:2, teams:0, cvp1:42242097.35, cvp:6642270.85, pron:1366976.15, tot:633, s1:171, s2:145, s3:164, s4:153},
+  {adcar:"Daniel Steven Perez Quinche", seg:"Construccion", dir:"Pacifico", cli:31, ec:90, pp:35, cc:75, wa:67, correo:14, llamada:19, teams:7, cvp1:9710018.01, cvp:2474222.98, pron:1285258.58, tot:431, s1:69, s2:141, s3:104, s4:117},
+  {adcar:"Haimer Alexander Herrera Holguin", seg:"Construccion", dir:"Pacifico", cli:29, ec:96, pp:45, cc:82, wa:95, correo:47, llamada:21, teams:39, cvp1:20889952.73, cvp:10495691.53, pron:5783052.88, tot:588, s1:31, s2:314, s3:179, s4:64},
+  {adcar:"Karen Tatiana Aldana Veloza", seg:"Construccion", dir:"Pacifico", cli:39, ec:124, pp:32, cc:36, wa:47, correo:18, llamada:0, teams:2, cvp1:24202264.84, cvp:5882906.66, pron:1294023.17, tot:385, s1:62, s2:56, s3:98, s4:169},
+  {adcar:"Valentina Olarte Moreno", seg:"Construccion", dir:"Pacifico", cli:40, ec:100, pp:36, cc:49, wa:43, correo:75, llamada:12, teams:1, cvp1:18479236, cvp:5293131.69, pron:2784685.42, tot:548, s1:94, s2:143, s3:131, s4:180},
+  {adcar:"Yeimy Carolina Garzon Vargas", seg:"Construccion", dir:"Pacifico", cli:56, ec:122, pp:41, cc:22, wa:17, correo:13, llamada:45, teams:0, cvp1:17567338.92, cvp:4628086.79, pron:1683177.95, tot:512, s1:56, s2:108, s3:213, s4:135},
+  // ── DISTRIBUCIÓN (16 filas) ──
+  {adcar:"Heidy Melo", seg:"Distribucion", dir:"Centro-Sur", cli:83, ec:4, pp:96, cc:13, wa:19, correo:0, llamada:0, teams:0, cvp1:67747061.72, cvp:7374937.62, pron:0, tot:271, s1:10, s2:172, s3:60, s4:29},
+  {adcar:"Maria Camila Garzon Florez", seg:"Distribucion", dir:"Centro-Sur", cli:71, ec:2, pp:2, cc:6, wa:3, correo:7, llamada:1, teams:1, cvp1:65989372.4, cvp:7033033.6, pron:166350.96, tot:118, s1:66, s2:0, s3:0, s4:52},
+  {adcar:"Luis Gregorio Guasca", seg:"Distribucion", dir:"Centro-Sur", cli:78, ec:10, pp:38, cc:27, wa:33, correo:18, llamada:0, teams:2, cvp1:58081015.08, cvp:6637382.83, pron:0, tot:282, s1:22, s2:91, s3:78, s4:91},
+  {adcar:"Geraldine Triana Morera", seg:"Distribucion", dir:"Centro-Sur", cli:126, ec:1, pp:25, cc:20, wa:38, correo:9, llamada:12, teams:2, cvp1:74151404.71, cvp:6419352.72, pron:0, tot:384, s1:61, s2:110, s3:73, s4:140},
+  {adcar:"Lorena Gallo", seg:"Distribucion", dir:"Norte-Bajio", cli:79, ec:47, pp:62, cc:159, wa:126, correo:35, llamada:1, teams:29, cvp1:59401462.34, cvp:5943953.08, pron:0, tot:903, s1:161, s2:266, s3:225, s4:251},
+  {adcar:"Viviana Chocue Romero", seg:"Distribucion", dir:"Norte-Bajio", cli:42, ec:0, pp:1, cc:17, wa:205, correo:58, llamada:5, teams:64, cvp1:21919689.55, cvp:10160905.77, pron:0, tot:980, s1:152, s2:267, s3:315, s4:246},
+  {adcar:"Yenifer Yulied Zamora Ortegon", seg:"Distribucion", dir:"Norte-Bajio", cli:68, ec:2, pp:16, cc:204, wa:87, correo:82, llamada:8, teams:54, cvp1:49924615.52, cvp:8157527.01, pron:1000000, tot:664, s1:122, s2:184, s3:164, s4:194},
+  {adcar:"Cristian Felipe Sierra Pena", seg:"Distribucion", dir:"Norte-Bajio", cli:59, ec:1, pp:4, cc:58, wa:35, correo:8, llamada:2, teams:14, cvp1:56177321.23, cvp:6357802.09, pron:0, tot:295, s1:54, s2:66, s3:80, s4:95},
+  {adcar:"Andrea Saenz", seg:"Distribucion", dir:"Norte-Bajio", cli:54, ec:4, pp:16, cc:75, wa:22, correo:53, llamada:2, teams:11, cvp1:34099335.55, cvp:16639766.9, pron:381865.3, tot:328, s1:104, s2:71, s3:65, s4:88},
+  {adcar:"Maria Del Pilar Cardenas", seg:"Distribucion", dir:"Pacifico", cli:25, ec:0, pp:1, cc:18, wa:1, correo:0, llamada:0, teams:0, cvp1:17293004.96, cvp:19800576.74, pron:0, tot:157, s1:13, s2:59, s3:35, s4:50},
+  {adcar:"Yeimy Patricia Villamil Sanchez", seg:"Distribucion", dir:"Pacifico", cli:55, ec:8, pp:48, cc:160, wa:33, correo:72, llamada:20, teams:12, cvp1:31885651.33, cvp:14526534.42, pron:3755698.22, tot:618, s1:167, s2:159, s3:107, s4:185},
+  {adcar:"Lineth Alba", seg:"Distribucion", dir:"Pacifico", cli:47, ec:2, pp:42, cc:70, wa:78, correo:20, llamada:2, teams:26, cvp1:43900371.58, cvp:6756475.9, pron:2200000, tot:465, s1:66, s2:154, s3:109, s4:136},
+  {adcar:"Cristian Felipe Sierra Pena", seg:"Distribucion", dir:"Pacifico", cli:80, ec:1, pp:4, cc:58, wa:35, correo:8, llamada:2, teams:14, cvp1:78468394.79, cvp:954175.09, pron:0, tot:295, s1:54, s2:66, s3:80, s4:95},
+  {adcar:"David Buitrago", seg:"Distribucion", dir:"Pacifico", cli:27, ec:1, pp:3, cc:5, wa:8, correo:1, llamada:0, teams:0, cvp1:18029669.5, cvp:1474291.22, pron:0, tot:129, s1:18, s2:28, s3:44, s4:39},
+  {adcar:"Ronald Ospina", seg:"Distribucion", dir:"Pacifico", cli:57, ec:15, pp:22, cc:14, wa:15, correo:3, llamada:21, teams:15, cvp1:32780903.24, cvp:3423524.09, pron:0, tot:306, s1:80, s2:87, s3:71, s4:68},
+  {adcar:"Stefany Garcia Rocha", seg:"Distribucion", dir:"Pacifico", cli:121, ec:16, pp:14, cc:54, wa:19, correo:6, llamada:2, teams:15, cvp1:76356388.27, cvp:3722609.67, pron:0, tot:256, s1:41, s2:64, s3:31, s4:120},
+  // ── INDUSTRIAL Y TRANSFORMACIÓN (6 filas) ──
+  {adcar:"Paola Orjuela", seg:"IndustrialTransformacion", dir:"Centro-Sur", cli:41, ec:33, pp:32, cc:7, wa:21, correo:2, llamada:9, teams:0, cvp1:60289704.6, cvp:5019900.19, pron:2325152.05, tot:333, s1:39, s2:36, s3:120, s4:138},
+  {adcar:"Jose Sepulveda", seg:"IndustrialTransformacion", dir:"Centro-Sur", cli:72, ec:8, pp:78, cc:39, wa:27, correo:46, llamada:2, teams:19, cvp1:53353595.16, cvp:13534139.08, pron:2382416.54, tot:579, s1:48, s2:268, s3:55, s4:208},
+  {adcar:"Daniel Taborda", seg:"IndustrialTransformacion", dir:"Norte-Bajio", cli:47, ec:0, pp:2, cc:80, wa:3, correo:50, llamada:0, teams:22, cvp1:55749260.78, cvp:17986615.17, pron:2950000, tot:236, s1:43, s2:85, s3:34, s4:74},
+  {adcar:"Jean Carlos Onate", seg:"IndustrialTransformacion", dir:"Norte-Bajio", cli:48, ec:5, pp:7, cc:116, wa:32, correo:57, llamada:5, teams:4, cvp1:46372871.55, cvp:6461576.62, pron:1621911.09, tot:379, s1:73, s2:93, s3:111, s4:102},
+  {adcar:"Omar Fabio Sanchez Cabezas", seg:"IndustrialTransformacion", dir:"Pacifico", cli:39, ec:1, pp:10, cc:84, wa:14, correo:51, llamada:16, teams:20, cvp1:48836795.35, cvp:7874642.26, pron:4051911.09, tot:592, s1:140, s2:150, s3:148, s4:154},
+  {adcar:"Marlon Jayr Serrano Montanez", seg:"IndustrialTransformacion", dir:"Pacifico", cli:42, ec:1, pp:0, cc:193, wa:108, correo:15, llamada:0, teams:51, cvp1:36562817.92, cvp:7793394.65, pron:1000000.06, tot:782, s1:183, s2:235, s3:152, s4:212}
 ];
 // 18 Construcción + 16 filas de Distribución + 6 Industrial y Transformación = 40 filas · 39 ADCARs únicos · 2,048 clientes
 // Cristian Felipe Sierra Pena atiende clientes en Norte-Bajío y Pacífico: tiene una fila por dirección (las actividades se registran por ADCAR y son las mismas en ambas filas)
-// Fuente: "Avance corte al 25 Noviembre.xlsx" (hoja BASE) · seguimiento exclusivo de Noviembre 2026
-// cvp1 = Proyectada 01 Nov (null en Construcción: la columna M del Excel tiene #REF!) · cvp18 = Proyectada 18 Nov · cvp = Proyectada 25 Nov
+// Fuente: "Avance corte a las 11 am 30 Noviembre.xlsx" (hoja BASE) · seguimiento exclusivo de Noviembre 2026
+// cvp1 = Proyectada 01 Nov · cvp = Proyectada 30 Nov (columnas L y O del Excel)
 // tot = Total Actividades (columna Q) · s1..s4 = Semanas 1 a 4 (columnas R a U)
 
 function normN(s){return s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ');}
@@ -437,82 +432,80 @@ function adcarLabel(adcar){return INCAPACIDAD.has(normN(adcar))?'🏥 '+adcar:ad
 // ===================== IDIOMA / LANGUAGE (ES · EN) =====================
 const I18N={
   es:{
-    title:'Informe Gerencial — Seguimiento Tres Segmentos · Avance Noviembre 2026 (corte 25 Nov)',
+    title:'Informe Gerencial — Seguimiento Tres Segmentos · Avance Noviembre 2026 (corte 30 Nov)',
     hdrTitle:'📊 Informe Gerencial de Seguimiento',
-    hdrSub:'Tres Segmentos · Cartera Vencida & Actividades · Avance de Noviembre 2026 (01–25 Nov)',
-    badge:'Corte 25 Nov 2026',
+    hdrSub:'Tres Segmentos · Cartera Vencida & Actividades · Avance de Noviembre 2026 (01–30 Nov)',
+    badge:'Corte 30 Nov 2026 (11:00 am)',
     fSeg:'Segmento',fDir:'Dirección',clearF:'✕ Borrar filtros',
     segDist:'Distribución',segCons:'Construcción',segInd:'Ind. y Transformación',segIndShort:'Ind.Transf.',
     dirNB:'Norte-Bajío',dirCS:'Centro-Sur',dirPac:'Pacífico',
     activeFilters:'Filtros activos',noData:'Sin datos',na:'N/D',
-    kpiTitle:'Resumen Consolidado — Avance de Noviembre 2026 (corte 25 Nov)',
+    kpiTitle:'Resumen Consolidado — Avance de Noviembre 2026 (corte 30 Nov)',
     kpiCli:'Clientes Totales',segUnit:'segmento(s)',dirUnit:'dirección(es)',
     kpiCvp1:'CVP al 01 Nov',kpiCvp1Sub:'Cartera proyectada inicio período',
     kpiCvp1SubPartial:'Sin Construcción (dato no disponible)',kpiCvp1SubNA:'Dato no disponible en el Excel',
-    kpiCvp18:'CVP al 18 Nov',kpiCvp18Sub:'Cartera proyectada a mitad de período',
-    kpiCvp:'CVP al 25 Nov',kpiCvpSub:'Cartera proyectada al corte',
+    kpiCvp:'CVP al 30 Nov',kpiCvpSub:'Cartera proyectada al corte',
     kpiPron:'Pronóstico',kpiPronSub:'Meta de recaudo proyectada',
-    kpiCumpl:'Cumplimiento Pronóstico',kpiCumplSub:'Pronóstico ÷ CVP al 25 Nov',
+    kpiCumpl:'Cumplimiento Pronóstico',kpiCumplSub:'Pronóstico ÷ CVP al 30 Nov',
     cutTimes:'Horarios de corte',cut1:'🕚 11:00 am',cut2:'🕑 2:00 pm',cut3:'🕕 6:00 pm',cut4:'🕙 10:00 pm',
     secCump:'🎯 Porcentaje de cumplimiento',cumpTitle:'Porcentaje de cumplimiento',
-    cumpNote:'· Pronóstico ÷ CVP al 25 Nov · avance al corte del 25 de noviembre de 2026',
+    cumpNote:'· Pronóstico ÷ CVP al 30 Nov · avance al corte del 30 de noviembre de 2026',
     cumpTotal:'Cumplimiento Total General',stOk:'En cumplimiento',stRisk:'En riesgo',stBad:'Incumplimiento',
     segProgress:'Avance por segmento',semTitle:'Semáforo % cumplimiento pronóstico',
-    grandTotal:'Total General',tipForecast:'Pronóstico (Meta)',tipPortfolio:'CVP al 25 Nov',tipCompliance:'Porcentaje de cumplimiento',
+    grandTotal:'Total General',tipForecast:'Pronóstico (Meta)',tipPortfolio:'CVP al 30 Nov',tipCompliance:'Porcentaje de cumplimiento',
     secTrend:'📈 Evolución Semanal de Actividades',trendTitle:'Tendencia Semanal de Actividades',
-    trendNote:'· 4 semanas · 01-25 Nov (semana 4 parcial)',
-    wk1:'Semana 1\n(01-07 Nov)',wk2:'Semana 2\n(08-14 Nov)',wk3:'Semana 3\n(15-21 Nov)',wk4:'Semana 4\n(22-25 Nov)',
+    trendNote:'· 4 semanas · 01-30 Nov (semana 4 parcial)',
+    wk1:'Semana 1\n(01-07 Nov)',wk2:'Semana 2\n(08-14 Nov)',wk3:'Semana 3\n(15-21 Nov)',wk4:'Semana 4\n(22-30 Nov)',
     sumTitle:'Resumen de Actividades del Período',sumEc:'Est. Cuenta/Sem:',sumPp:'Promesa Pago:',sumCc:'Cont. Comercial:',
     contactTotal:'Contacto Cliente — Total:',
     chWa:'WhatsApp:',chMail:'Correo:',chCall:'Llamada:',chTeams:'Teams:',
     mail:'Correo',call:'Llamada',
     secDetail:'📋 Detalle por ADCAR',
     thRk:'Rk',thSeg:'Seg.',thDir:'Dir.',thCli:'Cli',thEc:'Est.Cta/Sem',thPp:'Prom.Pago',thCc:'Ct.Comercial',thCte:'Contacto Cliente',
-    thTotAct:'Total Act.',thCvp:'CVP 25Nov',thPron:'Pronóst.',thAv:'%Av.Pron',thPond:'Ponderado',thN:'N°',thMail:'Mail',thTel:'Tel',thTot:'Tot',
+    thTotAct:'Total Act.',thCvp:'CVP 30Nov',thPron:'Pronóst.',thAv:'%Av.Pron',thPond:'Ponderado',thN:'N°',thMail:'Mail',thTel:'Tel',thTot:'Tot',
     secTop:'📊 Top 5 Gestión — Total Actividades Registradas',topPos:'Top 5 Gestión Positiva',topImp:'Top 5 Oportunidad de Mejora',
-    notesTitle:'ℹ️ Notas de datos · Avance de Noviembre 2026 (corte 25 Nov)',
-    note1:'Seguimiento correspondiente únicamente al mes de noviembre de 2026 (01–25 Nov); la semana 4 (22–25 Nov) es parcial.',
+    notesTitle:'ℹ️ Notas de datos · Avance de Noviembre 2026 (corte 30 Nov)',
+    note1:'Seguimiento correspondiente únicamente al mes de noviembre de 2026 (01–30 Nov); la semana 4 (22–30 Nov) es parcial.',
     note3:'Ranking de ADCAR = ponderado: 20% Est.Cta/Sem + 20% Prom.Pago + 20% Ct.Comercial + 20% Contacto Cliente (cada uno en relación con la cantidad de clientes, con tope de 100%) + 20% %Av.Pron (Pronóstico).',
-    note2:'Cumplimiento = Pronóstico ÷ CVP al 25 Nov (el Excel de noviembre no incluye una columna «CV Noviembre»).'
+    note2:'Cumplimiento = Pronóstico ÷ CVP al 30 Nov (el Excel de noviembre no incluye una columna «CV Noviembre»).'
   },
   en:{
-    title:'Management Report — Three-Segment Follow-up · November 2026 Progress (cut-off Nov 25)',
+    title:'Management Report — Three-Segment Follow-up · November 2026 Progress (cut-off Nov 30)',
     hdrTitle:'📊 Management Follow-up Report',
-    hdrSub:'Three Segments · Overdue Portfolio & Activities · November 2026 Progress (Nov 1–25)',
-    badge:'Cut-off Nov 25, 2026',
+    hdrSub:'Three Segments · Overdue Portfolio & Activities · November 2026 Progress (Nov 1–30)',
+    badge:'Cut-off Nov 30, 2026 (11:00 AM)',
     fSeg:'Segment',fDir:'Region',clearF:'✕ Clear filters',
     segDist:'Distribution',segCons:'Construction',segInd:'Industrial & Transformation',segIndShort:'Ind. & Transf.',
     dirNB:'North-Bajío',dirCS:'Center-South',dirPac:'Pacific',
     activeFilters:'Active filters',noData:'No data',na:'N/A',
-    kpiTitle:'Consolidated Summary — November 2026 Progress (cut-off Nov 25)',
+    kpiTitle:'Consolidated Summary — November 2026 Progress (cut-off Nov 30)',
     kpiCli:'Total Customers',segUnit:'segment(s)',dirUnit:'region(s)',
     kpiCvp1:'CVP as of Nov 01',kpiCvp1Sub:'Projected portfolio at period start',
     kpiCvp1SubPartial:'Excludes Construction (data not available)',kpiCvp1SubNA:'Data not available in the Excel file',
-    kpiCvp18:'CVP as of Nov 18',kpiCvp18Sub:'Projected portfolio at mid-period',
-    kpiCvp:'CVP as of Nov 25',kpiCvpSub:'Projected portfolio at cut-off',
+    kpiCvp:'CVP as of Nov 30',kpiCvpSub:'Projected portfolio at cut-off',
     kpiPron:'Forecast',kpiPronSub:'Projected collection target',
-    kpiCumpl:'Forecast Compliance',kpiCumplSub:'Forecast ÷ CVP as of Nov 25',
+    kpiCumpl:'Forecast Compliance',kpiCumplSub:'Forecast ÷ CVP as of Nov 30',
     cutTimes:'Cut-off times',cut1:'🕚 11:00 AM',cut2:'🕑 2:00 PM',cut3:'🕕 6:00 PM',cut4:'🕙 10:00 PM',
     secCump:'🎯 Compliance percentage',cumpTitle:'Compliance percentage',
-    cumpNote:'· Forecast ÷ CVP as of Nov 25 · progress as of the Nov 25, 2026 cut-off',
+    cumpNote:'· Forecast ÷ CVP as of Nov 30 · progress as of the Nov 30, 2026 cut-off',
     cumpTotal:'Overall Total Compliance',stOk:'On target',stRisk:'At risk',stBad:'Non-compliance',
     segProgress:'Progress by segment',semTitle:'Forecast compliance % traffic light',
-    grandTotal:'Grand Total',tipForecast:'Forecast (Target)',tipPortfolio:'CVP as of Nov 25',tipCompliance:'Compliance percentage',
+    grandTotal:'Grand Total',tipForecast:'Forecast (Target)',tipPortfolio:'CVP as of Nov 30',tipCompliance:'Compliance percentage',
     secTrend:'📈 Weekly Activity Trend',trendTitle:'Weekly Activity Trend',
-    trendNote:'· 4 weeks · Nov 1–25 (week 4 partial)',
-    wk1:'Week 1\n(Nov 1–7)',wk2:'Week 2\n(Nov 8–14)',wk3:'Week 3\n(Nov 15–21)',wk4:'Week 4\n(Nov 22–25)',
+    trendNote:'· 4 weeks · Nov 1–30 (week 4 partial)',
+    wk1:'Week 1\n(Nov 1–7)',wk2:'Week 2\n(Nov 8–14)',wk3:'Week 3\n(Nov 15–21)',wk4:'Week 4\n(Nov 22–30)',
     sumTitle:'Period Activity Summary',sumEc:'Account Stmt./Wk:',sumPp:'Payment Promise:',sumCc:'Commercial Contact:',
     contactTotal:'Customer Contact — Total:',
     chWa:'WhatsApp:',chMail:'Email:',chCall:'Call:',chTeams:'Teams:',
     mail:'Email',call:'Call',
     secDetail:'📋 ADCAR Detail',
     thRk:'Rk',thSeg:'Seg.',thDir:'Reg.',thCli:'Cust.',thEc:'Acct.Stmt/Wk',thPp:'Pay.Promise',thCc:'Comm.Contact',thCte:'Customer Contact',
-    thTotAct:'Total Act.',thCvp:'CVP Nov 25',thPron:'Forecast',thAv:'%Fcst.Prog.',thPond:'Weighted',thN:'No.',thMail:'Mail',thTel:'Call',thTot:'Tot',
+    thTotAct:'Total Act.',thCvp:'CVP Nov 30',thPron:'Forecast',thAv:'%Fcst.Prog.',thPond:'Weighted',thN:'No.',thMail:'Mail',thTel:'Call',thTot:'Tot',
     secTop:'📊 Top 5 Performance — Total Activities Logged',topPos:'Top 5 Best Performers',topImp:'Top 5 Improvement Opportunities',
-    notesTitle:'ℹ️ Data notes · November 2026 Progress (cut-off Nov 25)',
-    note1:'Follow-up covering the month of November 2026 only (Nov 1–25); week 4 (Nov 22–25) is partial.',
+    notesTitle:'ℹ️ Data notes · November 2026 Progress (cut-off Nov 30)',
+    note1:'Follow-up covering the month of November 2026 only (Nov 1–30); week 4 (Nov 22–30) is partial.',
     note3:'ADCAR ranking = weighted score: 20% Acct.Stmt/Wk + 20% Pay.Promise + 20% Comm.Contact + 20% Customer Contact (each relative to number of customers, capped at 100%) + 20% %Fcst.Prog. (Forecast).',
-    note2:'Compliance = Forecast ÷ CVP as of Nov 25 (the November Excel file has no “November overdue portfolio” column).'
+    note2:'Compliance = Forecast ÷ CVP as of Nov 30 (the November Excel file has no “November overdue portfolio” column).'
   }
 };
 let LANG='es';
@@ -574,7 +567,7 @@ function semCump(p){return p>=SEM.green?'#53CC80':p<=SEM.red?'#F22331':'#FFB000'
 function semCumpSoft(p){return p>=SEM.green?'#9BE0B6':p<=SEM.red?'#F22331':'#FFD27A';}
 
 function renderCumplimiento(data){
-  // Meta = Pronóstico (100%). Porcentaje de cumplimiento = Pronóstico ÷ Cartera (Proyectada 25 Nov · Noviembre 2026)
+  // Meta = Pronóstico (100%). Porcentaje de cumplimiento = Pronóstico ÷ Cartera (Proyectada 30 Nov · Noviembre 2026)
   // (si la cartera supera al Pronóstico, el porcentaje baja: no se está cumpliendo)
   // Total General en un panel propio (barra grande, cifra destacada) y, aparte, el avance de cada segmento
   const groups=[
@@ -629,7 +622,7 @@ function renderCumplimiento(data){
 }
 
 function renderTendencia(data){
-  // Líneas de tendencia reales: 4 semanas (columnas R, S, T y U del Excel) · la semana 4 es parcial (corte 25 Nov)
+  // Líneas de tendencia reales: 4 semanas (columnas R, S, T y U del Excel) · la semana 4 es parcial (corte 30 Nov)
   const lbl=[t('wk1'),t('wk2'),t('wk3'),t('wk4')];
 
   // Acumular totales por segmento
@@ -703,7 +696,6 @@ function updateKPIs(data){
   // Proyectada 01 Nov no está disponible para Construcción (columna M del Excel con #REF!)
   const cvp1Rows=data.filter(r=>r.cvp1!==null);
   const totalCvp1=cvp1Rows.reduce((s,r)=>s+r.cvp1,0);
-  const totalCvp18=data.reduce((s,r)=>s+r.cvp18,0);
   const totalCvp=data.reduce((s,r)=>s+r.cvp,0);
   const totalPron=data.reduce((s,r)=>s+r.pron,0);
   const cumplimiento=totalCvp>0?(totalPron/totalCvp)*100:0;
@@ -712,11 +704,10 @@ function updateKPIs(data){
   document.getElementById('kpi-clientes').textContent=fmtN(totalCli);
   document.getElementById('kpi-cvp1').textContent=cvp1Rows.length?fmtC(totalCvp1):t('na');
   document.getElementById('kpi-sub-cvp1').textContent=cvp1Rows.length===data.length?t('kpiCvp1Sub'):(cvp1Rows.length?t('kpiCvp1SubPartial'):t('kpiCvp1SubNA'));
-  document.getElementById('kpi-cvp18').textContent=fmtC(totalCvp18);
   document.getElementById('kpi-cvp').textContent=fmtC(totalCvp);
   document.getElementById('kpi-pronostico').textContent=fmtC(totalPron);
   document.getElementById('kpi-pendiente').textContent=cumplimiento.toFixed(1)+'%';
-  // Verde si se cumplió el pronóstico (Pronóstico ≥ Proyectada 25 Nov); rojo en caso contrario
+  // Verde si se cumplió el pronóstico (Pronóstico ≥ Proyectada 30 Nov); rojo en caso contrario
   document.getElementById('kpi-card-cumpl').className='kpi-card '+(totalCvp>0&&totalPron>=totalCvp?'green':'red');
   document.getElementById('kpi-sub-clientes').textContent=`${segs.size} ${t('segUnit')} · ${dirs.size} ${t('dirUnit')} · ${new Set(data.map(r=>normN(r.adcar))).size} ADCARs`;
 }
@@ -856,16 +847,5 @@ window.addEventListener('load',()=>{
   window.addEventListener('resize',()=>{Object.values(charts).forEach(c=>c.resize());});
 });
 </script>
-<!-- slide-nav -->
-<style>
-body{padding-bottom:64px;}
-#slide-nav{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #d0d7de;border-radius:20px;padding:6px 14px;font:600 12px -apple-system,'Segoe UI',system-ui,sans-serif;color:#1a1a2e;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:9999;}
-#slide-nav a{color:#3B6FD4;text-decoration:none;font-size:14px;}
-#slide-nav a:hover{color:#0000B3;}
-#slide-nav .sn-dis{color:#c4c9d1;font-size:14px;}
-#slide-nav .sn-lbl{color:#5a6275;font-weight:500;}
-</style>
-<div id="slide-nav"><span class="sn-dis">&#9664;</span><span>1 / 2</span><span class="sn-lbl">Tres segmentos</span><a href="construccion.html" title="Slide 2">&#9654;</a></div>
-<script>document.addEventListener('keydown',function(e){if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')location.href='construccion.html';});</script>
 </body>
 </html>
