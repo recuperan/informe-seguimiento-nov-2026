@@ -109,6 +109,10 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
   .section-title{font-size:15px;font-weight:700;color:var(--text);}
   .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
 .grid-2>*{min-width:0;}
+.detail-toggle{display:inline-flex;align-items:center;gap:8px;padding:10px 28px;border-radius:22px;border:1.5px solid var(--accent);background:var(--accent);color:#fff;font-size:13px;font-weight:600;font-family:inherit;cursor:pointer;}
+.detail-toggle:hover{filter:brightness(1.08);}
+.detail-toggle.open{background:#fff;color:var(--accent);}
+body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hidden!important;visibility:hidden!important;margin:0!important;padding:0!important;border:0!important;}
   @media(max-width:1000px){.grid-2{grid-template-columns:1fr;}}
   .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;}
   .card-title{font-size:13px;font-weight:700;color:var(--text);margin-bottom:14px;display:flex;align-items:center;gap:6px;}
@@ -174,7 +178,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
 
 </style>
 </head>
-<body>
+<body class="compact">
 
 <div class="header">
   <div>
@@ -282,7 +286,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
           <span style="font-size:15px;color:var(--muted);">≥</span>
           <input type="number" id="sem-green" value="90" min="0" step="1" oninput="onSemChange()" style="width:76px;padding:7px 10px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;color:var(--text);">
         </div>
-      <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
+      <div class="detail-extra" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
         <div style="font-size:11px;font-weight:800;color:#3B6FD4;text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px;" data-i18n="commTitle">Comentarios de Cierre por Segmento</div>
         <div class="grid-2">
           <div style="border:1px solid var(--border);border-left:4px solid #6a2fcf;border-radius:8px;padding:14px 16px;background:#fff;font-size:12.5px;line-height:1.6;color:var(--text);">
@@ -311,7 +315,11 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
     </div>
   </div>
 
-  <div class="section">
+  <div id="detail-toggle-wrap" style="display:flex;justify-content:center;margin:4px 0 28px;">
+      <button type="button" id="detail-toggle" class="detail-toggle" aria-expanded="false" aria-controls="detail-extra-note" onclick="toggleDetails()"><span id="detail-toggle-ico" aria-hidden="true">▼</span><span id="detail-toggle-txt" data-i18n="detShow">Ver detalles</span></button>
+    </div>
+
+  <div class="section detail-extra">
     <div class="section-header">
       <div class="section-title" data-i18n="secTrend">📈 Evolución Semanal de Actividades</div>
     </div>
@@ -343,7 +351,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
     </div>
   </div>
 
-  <div class="section">
+  <div class="section detail-extra">
     <div class="section-header"><div class="section-title" data-i18n="secDetail">📋 Detalle por ADCAR</div></div>
     <div class="card" style="padding:0;overflow:hidden;">
       <div style="overflow-x:auto;width:100%;">
@@ -388,7 +396,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
     </div>
   </div>
 
-  <div class="section">
+  <div class="section detail-extra">
     <div class="section-header"><div class="section-title" data-i18n="secTop">📊 Top 5 Gestión — Total Actividades Registradas</div></div>
     <div class="grid-2">
       <div class="card">
@@ -402,7 +410,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
     </div>
   </div>
 
-  <div class="card" style="font-size:12px;color:var(--muted);line-height:1.6;">
+  <div class="card detail-extra" id="detail-extra-note" style="font-size:12px;color:var(--muted);line-height:1.6;">
     <div class="card-title" data-i18n="notesTitle">ℹ️ Notas de datos · Cierre de Noviembre 2026</div>
     <ul style="padding-left:18px;">
       <li data-i18n="note1">Seguimiento correspondiente únicamente al mes de noviembre de 2026 (01–30 Nov); la semana 4 corresponde al 22–30 Nov (cierre de mes).</li>
@@ -723,7 +731,7 @@ const I18N={
     segDist:'Distribución',segCons:'Construcción',segInd:'Ind. y Transformación',segIndShort:'Ind.Transf.',
     dirNB:'Norte-Bajío',dirCS:'Centro-Sur',dirPac:'Pacífico',
     activeFilters:'Filtros activos',noData:'Sin datos',na:'N/D',
-    kpiTitle:'Resumen Consolidado — Cierre de Noviembre 2026',
+    kpiTitle:'Resumen Consolidado — Cierre de Noviembre 2026',detShow:'Ver detalles',detHide:'Ocultar detalles',
     kpiCli:'Clientes Totales',segUnit:'segmento(s)',dirUnit:'dirección(es)',
     kpiCvp1:'CVP al 01 Nov',kpiCvp1Sub:'Cartera proyectada inicio período',
     kpiCvp1SubPartial:'Sin Construcción (dato no disponible)',kpiCvp1SubNA:'Dato no disponible en el Excel',
@@ -769,7 +777,7 @@ const I18N={
     segDist:'Distribution',segCons:'Construction',segInd:'Industrial & Transformation',segIndShort:'Ind. & Transf.',
     dirNB:'North-Bajío',dirCS:'Center-South',dirPac:'Pacific',
     activeFilters:'Active filters',noData:'No data',na:'N/A',
-    kpiTitle:'Consolidated Summary — November 2026 Closing',
+    kpiTitle:'Consolidated Summary — November 2026 Closing',detShow:'View details',detHide:'Hide details',
     kpiCli:'Total Customers',segUnit:'segment(s)',dirUnit:'region(s)',
     kpiCvp1:'CVP as of Nov 01',kpiCvp1Sub:'Projected portfolio at period start',
     kpiCvp1SubPartial:'Excludes Construction (data not available)',kpiCvp1SubNA:'Data not available in the Excel file',
@@ -1231,6 +1239,14 @@ function applyFilters(){
 }
 
 // ===================== INIT =====================
+function toggleDetails(){
+  const open=document.body.classList.toggle('compact')===false;
+  const b=document.getElementById('detail-toggle'),k=open?'detHide':'detShow',tx=document.getElementById('detail-toggle-txt');
+  b.classList.toggle('open',open);b.setAttribute('aria-expanded',String(open));
+  tx.dataset.i18n=k;tx.textContent=t(k);
+  document.getElementById('detail-toggle-ico').textContent=open?'\u25B2':'\u25BC';
+  if(open){requestAnimationFrame(()=>Object.values(charts).forEach(c=>c.resize()));}else{b.scrollIntoView({block:'center'});}
+}
 window.addEventListener('load',()=>{
   setCutData('cierre');
   initCharts();
