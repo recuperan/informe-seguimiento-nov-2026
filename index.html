@@ -686,8 +686,13 @@ function updateKPIs(data){
   document.getElementById('kpi-pendiente').textContent=cumplimiento.toFixed(1)+'%';
   // Pendiente por recaudar = CVP al 30 Nov − Pronóstico (nunca negativo)
   document.getElementById('kpi-pend-recaudar').textContent=t('kpiPend')+': '+fmtC(Math.max(totalCvp-totalPron,0));
-  // Verde si se cumplió el pronóstico (Pronóstico ≥ Proyectada 30 Nov); rojo en caso contrario
-  document.getElementById('kpi-card-cumpl').className='kpi-card '+(totalCvp>0&&totalPron>=totalCvp?'green':'red');
+  // Semáforo del encabezado: < 50% rojo · 50%–< 90% amarillo · ≥ 90% verde
+  const kpiColor=cumplimiento>=90?'#53CC80':cumplimiento<50?'#F22331':'#FFB000';
+  const kpiCard=document.getElementById('kpi-card-cumpl');
+  kpiCard.className='kpi-card';
+  kpiCard.style.borderLeftColor=kpiColor;
+  kpiCard.querySelector('.kpi-label').style.color=kpiColor;
+  document.getElementById('kpi-pendiente').style.color=kpiColor;
   document.getElementById('kpi-sub-clientes').textContent=`${segs.size} ${t('segUnit')} · ${dirs.size} ${t('dirUnit')} · ${new Set(data.map(r=>normN(r.adcar))).size} ADCARs`;
 }
 
