@@ -113,6 +113,9 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
 .detail-toggle:hover{filter:brightness(1.08);}
 .detail-toggle.open{background:#fff;color:var(--accent);}
 body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hidden!important;visibility:hidden!important;margin:0!important;padding:0!important;border:0!important;}
+#top-sticky{position:sticky;top:0;z-index:50;}
+@media(min-width:901px) and (min-height:800px){.kpi-section{position:sticky;top:var(--stk,0px);z-index:40;background:var(--bg);margin-top:-10px;padding:10px 0 12px;margin-bottom:12px;}}
+@media(max-width:900px),(max-height:799px){#top-sticky{display:contents;}.filters-bar{position:sticky;top:0;z-index:50;}}
   @media(max-width:1000px){.grid-2{grid-template-columns:1fr;}}
   .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;}
   .card-title{font-size:13px;font-weight:700;color:var(--text);margin-bottom:14px;display:flex;align-items:center;gap:6px;}
@@ -180,6 +183,7 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
 </head>
 <body class="compact">
 
+<div id="top-sticky">
 <div class="header">
   <div>
     <div style="font-size:18px;font-weight:800;color:#fff;" data-i18n="hdrTitle">📊 Informe Gerencial de Seguimiento</div>
@@ -212,6 +216,7 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
   <button class="filter-btn clear-btn" onclick="clearFilters()" data-i18n="clearF">✕ Borrar filtros</button>
 </div>
 <div class="active-filters" id="active-filters-bar"></div>
+</div>
 
 <div class="main">
 
@@ -1250,6 +1255,8 @@ function toggleDetails(){
 window.addEventListener('load',()=>{
   setCutData('cierre');
   initCharts();
+  const ts=document.getElementById('top-sticky'),setStk=()=>document.documentElement.style.setProperty('--stk',ts.offsetHeight+'px');
+  setStk();if(window.ResizeObserver)new ResizeObserver(setStk).observe(ts);
   applyLang();
   window.addEventListener('resize',()=>{Object.values(charts).forEach(c=>c.resize());});
 });
