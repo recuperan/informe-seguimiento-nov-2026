@@ -218,7 +218,15 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
     #detail-table td.sticky2{white-space:normal;word-break:break-word;line-height:1.25;font-size:10.5px;}
     .detail-toggle{padding:10px 22px;}
   }
-  /* ===== Modo oscuro: respeta la preferencia del dispositivo ===== */
+  /* ===== Franja superior siempre visible ===== */
+  @media(max-width:900px),(max-height:799px){
+    .header{position:sticky;top:0;z-index:60;}
+    .filters-bar{top:var(--hh,0px);}
+  }
+  @media(max-width:700px),(max-height:799px){
+    .header.compact{padding-top:8px;padding-bottom:8px;}
+    .header.compact .subtitle{display:none;}
+  }  /* ===== Modo oscuro: respeta la preferencia del dispositivo ===== */
   :root{color-scheme:light dark;}
   @media (prefers-color-scheme: dark){
     :root{--bg:#0f1218;--card:#171b24;--border:#2c3342;--text:#e7eaf1;--muted:#9ba5b8;--accent:#5b6cf0;
@@ -1402,6 +1410,17 @@ window.addEventListener('load',()=>{
   applyLang();
   window.addEventListener('resize',()=>{Object.values(charts).forEach(c=>c.resize());});
 });
-</script>
+// Franja superior: mide su altura (para anclar los filtros debajo) y se compacta al desplazarse
+(function(){
+  const h=document.querySelector('.header'); if(!h) return;
+  const setHH=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');
+  setHH(); if(window.ResizeObserver) new ResizeObserver(setHH).observe(h);
+  window.addEventListener('resize',setHH);
+  let c=false;
+  window.addEventListener('scroll',()=>{const y=window.scrollY;
+    if(!c&&y>140){c=true;h.classList.add('compact');}
+    else if(c&&y<30){c=false;h.classList.remove('compact');}
+  },{passive:true});
+})();</script>
 </body>
 </html>
