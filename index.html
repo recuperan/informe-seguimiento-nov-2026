@@ -226,7 +226,11 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
   @media(max-width:700px),(max-height:799px){
     .header.compact{padding-top:8px;padding-bottom:8px;}
     .header.compact .subtitle{display:none;}
-  }  /* ===== Modo oscuro: respeta la preferencia del dispositivo ===== */
+  }  /* ===== Detalle por ADCAR: encabezado de tabla siempre visible (scroll interno proporcional a la pantalla) ===== */
+  #detail-wrap{overflow-y:auto;overscroll-behavior:contain;max-height:var(--wrapmax,70vh);-webkit-overflow-scrolling:touch;}
+  #detail-table thead tr:nth-child(1) th{position:sticky;top:0;z-index:3;}
+  #detail-table thead tr:nth-child(2) th{position:sticky;top:calc(var(--th1,26px) - 1px);z-index:3;}
+  #detail-table thead tr th.sticky,#detail-table thead tr th.sticky2{top:0;z-index:5;}  /* ===== Modo oscuro: respeta la preferencia del dispositivo ===== */
   :root{color-scheme:light dark;}
   @media (prefers-color-scheme: dark){
     :root{--bg:#0f1218;--card:#171b24;--border:#2c3342;--text:#e7eaf1;--muted:#9ba5b8;--accent:#5b6cf0;
@@ -478,7 +482,7 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
   <div class="section detail-extra">
     <div class="section-header"><div class="section-title" data-i18n="secDetail">📋 Detalle por ADCAR</div></div>
     <div class="card" style="padding:0;overflow:hidden;">
-      <div style="overflow-x:auto;width:100%;">
+      <div id="detail-wrap" style="overflow-x:auto;width:100%;">
         <table class="data-table" id="detail-table">
           <colgroup>
             <col class="c-rank"><col class="c-adcar"><col class="c-seg"><col class="c-dir"><col class="c-cli">
@@ -1421,6 +1425,24 @@ window.addEventListener('load',()=>{
     if(!c&&y>140){c=true;h.classList.add('compact');}
     else if(c&&y<30){c=false;h.classList.remove('compact');}
   },{passive:true});
+})();// Detalle por ADCAR: altura del cuadro de la tabla = pantalla visible menos lo que queda fijo arriba (nunca se solapa)
+(function(){
+  const w=document.getElementById('detail-wrap'); if(!w) return;
+  const ts=document.getElementById('top-sticky'),hdr=document.querySelector('.header'),fb=document.querySelector('.filters-bar'),kp=document.querySelector('.kpi-section');
+  const layout=()=>{
+    let stuck=0;
+    if(ts&&getComputedStyle(ts).display!=='contents'){stuck=ts.offsetHeight;}
+    else{ if(hdr&&getComputedStyle(hdr).position==='sticky')stuck+=hdr.offsetHeight; if(fb&&getComputedStyle(fb).position==='sticky')stuck+=fb.offsetHeight; }
+    if(kp&&getComputedStyle(kp).position==='sticky')stuck+=kp.offsetHeight;
+    const vh=window.visualViewport?window.visualViewport.height:window.innerHeight;
+    w.style.setProperty('--wrapmax',Math.max(240,vh-stuck-16)+'px');
+    const r1=document.querySelector('#detail-table thead tr'); if(r1)document.documentElement.style.setProperty('--th1',r1.offsetHeight+'px');
+  };
+  layout();
+  window.addEventListener('resize',layout);
+  if(window.visualViewport)window.visualViewport.addEventListener('resize',layout);
+  if(window.ResizeObserver){const ro=new ResizeObserver(layout);[ts,hdr,fb,kp].forEach(e=>e&&ro.observe(e));}
+  window.addEventListener('load',layout);
 })();</script>
 </body>
 </html>
