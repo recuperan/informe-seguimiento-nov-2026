@@ -285,12 +285,12 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
           <span style="width:14px;height:14px;border-radius:50%;background:#F22331;display:inline-block;"></span>
           <span style="font-size:15px;color:var(--muted);">&lt;</span>
-          <input type="number" id="sem-red" value="60" min="0" step="1" oninput="onSemChange()" style="width:76px;padding:7px 10px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;color:var(--text);">
+          <input type="number" id="sem-red" value="60" min="0" step="1" oninput="onSemChange('red')" style="width:76px;padding:7px 10px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;color:var(--text);">
           <span style="width:14px;height:14px;border-radius:50%;background:#FFB000;display:inline-block;margin-left:10px;"></span>
           <span id="sem-yellow-range" style="font-size:15px;color:var(--muted);min-width:96px;">&ge; 60 y &lt; 90</span>
           <span style="width:14px;height:14px;border-radius:50%;background:#53CC80;display:inline-block;margin-left:10px;"></span>
           <span style="font-size:15px;color:var(--muted);">≥</span>
-          <input type="number" id="sem-green" value="90" min="0" step="1" oninput="onSemChange()" style="width:76px;padding:7px 10px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;color:var(--text);">
+          <input type="number" id="sem-green" value="90" min="0" step="1" oninput="onSemChange('green')" style="width:76px;padding:7px 10px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;color:var(--text);">
         </div>
       <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
         <div style="font-size:11px;font-weight:800;color:#3B6FD4;text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px;" data-i18n="commTitle">Comentarios de Cierre por Segmento</div>
@@ -898,11 +898,14 @@ const SEM={red:60,green:90};
 function updateSemRange(){
   document.getElementById('sem-yellow-range').textContent='≥ '+SEM.red+(LANG==='en'?' and':' y')+' < '+SEM.green;
 }
-function onSemChange(){
-  const r=parseFloat(document.getElementById('sem-red').value);
-  const g=parseFloat(document.getElementById('sem-green').value);
-  if(!isNaN(r))SEM.red=r;
-  if(!isNaN(g))SEM.green=g;
+function onSemChange(which){
+  const rEl=document.getElementById('sem-red');
+  const gEl=document.getElementById('sem-green');
+  const r=parseFloat(rEl.value);
+  const g=parseFloat(gEl.value);
+  const gap=SEM.green-SEM.red;
+  if(which==='red'&&!isNaN(r)){SEM.red=r;SEM.green=r+gap;gEl.value=SEM.green;}
+  else if(which==='green'&&!isNaN(g)){SEM.green=g;SEM.red=g-gap;rEl.value=SEM.red;}
   updateSemRange();
   if(document.getElementById('comm-cons-body')){
     document.getElementById('comm-cons-body').innerHTML = COMM_HTML[LANG].cons;
