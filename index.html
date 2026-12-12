@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
 <link rel="icon" href="data:,">
 <title>Informe Gerencial — Seguimiento Tres Segmentos · Cierre Noviembre 2026</title>
 <script>
@@ -179,6 +180,37 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
   .cut-notice{margin-top:10px;background:#fff5d6;border:1px solid #ffd980;color:#7a5200;border-radius:8px;padding:8px 14px;font-size:12px;font-weight:600;}
   
 
+  /* ===== Móvil ===== */
+  @media(max-width:700px){
+    .header{flex-wrap:wrap;gap:8px 10px;padding:12px 14px;}
+    .header>div:nth-child(2){order:1;flex:1 1 100%;flex-wrap:wrap;justify-content:space-between;gap:8px 10px!important;}
+    .header>div:nth-child(1){order:2;flex:1 1 100%;}
+    .header>div:nth-child(1)>div:first-child{font-size:16px!important;line-height:1.25;}
+    .header .subtitle{font-size:11px;line-height:1.35;}
+    .header .badge{font-size:10px;padding:3px 8px;}
+    .filters-bar{padding:10px 14px;gap:8px;position:static!important;}
+    .filter-label{flex:1 1 100%;margin:4px 0 0;}
+    .filter-divider{display:none;}
+    .filter-btn{padding:6px 11px;}
+    .active-filters{padding:6px 14px;}
+    .main{padding:14px;}
+    .kpi-section{position:static!important;margin-top:0!important;padding:0!important;}
+    .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+    .kpi-grid .kpi-card:last-child{grid-column:1/-1;}
+    .kpi-card{padding:12px 12px;}
+    .kpi-value{font-size:20px;}
+    .card{padding:14px 12px;}
+    .card-title{flex-wrap:wrap;}
+    .cump-box{padding:12px 14px!important;gap:10px!important;}
+    .cump-box>div{min-width:0!important;flex:1 1 100%!important;}
+    #cump-total-pct{font-size:38px!important;}
+    .chart-lg{height:300px;}
+    .sem-row{gap:6px!important;}
+    .sem-row input{width:62px!important;padding:6px 8px!important;}
+    .sem-row [style*="margin-left:10px"]{margin-left:2px!important;}
+    #sem-yellow-range{min-width:0!important;font-size:13px!important;}
+    .detail-toggle{padding:10px 22px;}
+  }
 </style>
 </head>
 <body class="compact">
@@ -268,7 +300,7 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
     <div class="section-header"><div class="section-title" data-i18n="secCump">🎯 Porcentaje de cumplimiento</div></div>
     <div class="card">
       <div class="card-title"><span class="dot" style="background:#8DB8F2"></span> <span data-i18n="cumpTitle">Porcentaje de cumplimiento</span> <span style="font-size:11px;color:var(--muted);font-weight:400;" data-i18n="cumpNote">· Pronóstico ÷ CVP al 30 Nov · cierre del 30 de noviembre de 2026</span></div>
-      <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#f4f7ff;border:1.5px solid #8DB8F2;border-left:6px solid #3B6FD4;border-radius:10px;padding:14px 20px;margin-bottom:18px;">
+      <div class="cump-box" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#f4f7ff;border:1.5px solid #8DB8F2;border-left:6px solid #3B6FD4;border-radius:10px;padding:14px 20px;margin-bottom:18px;">
         <div style="min-width:170px;">
           <div style="font-size:11px;font-weight:800;color:#3B6FD4;text-transform:uppercase;letter-spacing:.6px;" data-i18n="cumpTotal">Cumplimiento Total General</div>
           <div id="cump-total-pct" style="font-size:44px;font-weight:800;line-height:1.1;">—</div>
@@ -282,7 +314,7 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
       <div class="chart-container" id="chart-cumplimiento" style="height:200px;"></div>
       <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
         <div style="font-size:11px;font-weight:800;color:#3B6FD4;text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px;" data-i18n="semTitle">Semáforo % cumplimiento pronóstico</div>
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <div class="sem-row" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
           <span style="width:14px;height:14px;border-radius:50%;background:#F22331;display:inline-block;"></span>
           <span style="font-size:15px;color:var(--muted);">&lt;</span>
           <input type="number" id="sem-red" value="60" min="0" step="1" oninput="onSemChange('red')" style="width:76px;padding:7px 10px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;color:var(--text);">
@@ -933,7 +965,7 @@ function renderCumplimiento(data){
   const groups=[
     {name:t('segCons'),rows:data.filter(r=>r.seg==='Construccion')},
     {name:t('segDist'),rows:data.filter(r=>r.seg==='Distribucion')},
-    {name:t('segInd'),rows:data.filter(r=>r.seg==='IndustrialTransformacion')}
+    {name:window.innerWidth<700?t('segIndShort'):t('segInd'),rows:data.filter(r=>r.seg==='IndustrialTransformacion')}
   ].filter(g=>g.rows.length>0);
   const sum=(rows,k)=>rows.reduce((s,r)=>s+r[k],0);
   const stats=groups.map(g=>{
@@ -944,6 +976,7 @@ function renderCumplimiento(data){
   const total={name:t('grandTotal'),pron:tPron,cart:tCart,pct:tCart>0?(tPron/tCart)*100:0};
   // Misma escala en ambas gráficas para que las barras sean comparables
   const xMax=Math.max(100,Math.ceil(Math.max(total.pct,...stats.map(s=>s.pct))/10)*10);
+  const MOB=window.innerWidth<700;
   const tColor=semCump(total.pct);
   const pctEl=document.getElementById('cump-total-pct');
   pctEl.textContent=total.pct.toFixed(1)+'%';
@@ -954,9 +987,9 @@ function renderCumplimiento(data){
   const tip=s=>`<b>${s.name}</b><br>${t('tipForecast')}: <b>${fmtC(s.pron)}</b><br>${t('tipPortfolio')}: <b>${fmtC(s.cart)}</b><br>${t('tipCompliance')}: <b>${s.pct.toFixed(1)}%</b>`;
   charts['kt'].setOption({
     animationDuration:1400,animationEasing:'cubicOut',
-    tooltip:{trigger:'item',formatter:()=>tip(total)},
-    grid:{left:'2%',right:'8%',bottom:'14%',top:'6%',containLabel:true},
-    xAxis:{type:'value',min:0,max:xMax,axisLabel:{fontSize:11,formatter:'{value}%'},splitLine:{lineStyle:{color:'#eef0f3'}}},
+    tooltip:{trigger:'item',confine:true,formatter:()=>tip(total)},
+    grid:{left:MOB?'5%':'2%',right:MOB?'20%':'8%',bottom:'14%',top:'6%',containLabel:true},
+    xAxis:{type:'value',min:0,max:xMax,splitNumber:MOB?2:5,axisLabel:{fontSize:11,formatter:'{value}%'},splitLine:{lineStyle:{color:'#eef0f3'}}},
     yAxis:{type:'category',data:[total.name],axisTick:{show:false},axisLine:{show:false},axisLabel:{show:false}},
     series:[{type:'bar',barWidth:40,showBackground:true,backgroundStyle:{color:'#e3ebfa',borderRadius:6},
       data:[{value:+total.pct.toFixed(1),itemStyle:{color:semCumpSoft(total.pct),borderRadius:6}}],
@@ -967,11 +1000,11 @@ function renderCumplimiento(data){
   const names=rev.map(s=>s.name);
   charts['k'].setOption({
     tooltip:{
-      trigger:'axis',axisPointer:{type:'shadow'},
+      trigger:'axis',confine:true,axisPointer:{type:'shadow'},
       formatter:params=>tip(rev[params[0].dataIndex])
     },
-    grid:{left:'3%',right:'8%',bottom:'4%',top:'4%',containLabel:true},
-    xAxis:{type:'value',min:0,max:xMax,axisLabel:{fontSize:11,formatter:'{value}%'},splitLine:{lineStyle:{color:'#eef0f3'}}},
+    grid:{left:'3%',right:MOB?'16%':'8%',bottom:'4%',top:'4%',containLabel:true},
+    xAxis:{type:'value',min:0,max:xMax,splitNumber:MOB?2:5,axisLabel:{fontSize:11,formatter:'{value}%'},splitLine:{lineStyle:{color:'#eef0f3'}}},
     yAxis:{type:'category',data:names,axisTick:{show:false},axisLabel:{fontSize:12,fontWeight:'bold'}},
     series:[
       {name:t('tipCompliance'),type:'bar',barMaxWidth:40,
