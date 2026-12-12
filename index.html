@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light only">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>Informe Gerencial — Seguimiento Tres Segmentos · Cierre Noviembre 2026</title>
 <script>
@@ -210,6 +210,74 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
     .sem-row [style*="margin-left:10px"]{margin-left:2px!important;}
     #sem-yellow-range{min-width:0!important;font-size:13px!important;}
     .detail-toggle{padding:10px 22px;}
+  }
+  /* ===== Modo oscuro: respeta la preferencia del dispositivo ===== */
+  :root{color-scheme:light dark;}
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#0f1218;--card:#171b24;--border:#2c3342;--text:#e7eaf1;--muted:#9ba5b8;--accent:#5b6cf0;
+      --blue-tint:#1a2038;--green-tint:#13261c;--orange-tint:#2a2312;--red-tint:#2b1618;
+      --blue-light:#1f2647;--green-light:#14291f;--red-light:#321a1d;--orange-light:#2d2613;}
+    input[type=number]{background:var(--card);color:var(--text);}
+    .filter-btn:hover{color:#9fb0ff;}
+    .filter-btn.clear-btn{background:#3a1a1e;color:#ff6b78;}
+    .filter-btn.clear-btn:hover{background:#F22331;color:#fff;}
+    .active-filters{background:#1b2140;border-bottom-color:#3a4590;color:#b4c0ff;}
+    .kpi-card.blue .kpi-label,.kpi-card.blue .kpi-value{color:#9fb0ff;}
+    .kpi-card.green .kpi-label,.kpi-card.green .kpi-value{color:#5fd48f;}
+    .kpi-card.orange .kpi-label,.kpi-card.orange .kpi-value{color:#ffc34d;}
+    .kpi-card.purple .kpi-label,.kpi-card.purple .kpi-value{color:#b79bff;}
+    #kpi-pend-recaudar{color:var(--muted)!important;}
+    .data-table th{background:#1b2030;}
+    .data-table td{border-bottom-color:#232938;}
+    .data-table tr:hover td,.data-table tr:hover td.sticky,.top-item:hover{background:#1e2433;}
+    .data-table td.sticky,.data-table th.sticky{background:var(--card);box-shadow:2px 0 4px rgba(0,0,0,.5);}
+    .seg-badge.cons{background:#2a2250;color:#c3adff;}
+    .seg-badge.dist{background:#1f2647;color:#9fb0ff;}
+    .seg-badge.indt{background:#3a2e10;color:#ffcf66;}
+    .dir-badge.norte{background:#143222;color:#6fe0a0;}
+    .dir-badge.centro{background:#3a2e10;color:#ffcf66;}
+    .dir-badge.pacifico{background:#12304a;color:#7cc4ff;}
+    .progress-bar-bg{background:#2a3040;}
+    .top-pos.pos1{background:#5b6cf0;color:#fff;}.top-pos.pos2{background:#4a5ad8;color:#fff;}
+    .top-pos.pos3{background:#3b4bb8;color:#fff;}.top-pos.pos4,.top-pos.pos5{background:#1f2647;color:#9fb0ff;}
+    .top-val.positive{color:#4fd68b;}
+    .chip.wa{background:#143222;color:#6fe0a0;}.chip.correo{background:#1f2647;color:#9fb0ff;}
+    .chip.llamada{background:#3a2e10;color:#ffcf66;}.chip.teams{background:#2a2250;color:#c3adff;}
+    .sum-item{background:#1b2030;}
+    .detail-toggle.open{background:var(--card);color:#9fb0ff;}
+    .cut-chip{background:#1b2030;}
+    .cut-chip:hover{background:#222a45;}
+    .cut-chip.cierre-chip{background:#12281c;border-color:#2f8f5b;}
+    .cut-chip.cierre-chip:hover{background:#173a27;border-color:#3fb577;}
+    .cut-chip.active{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:none;}
+    .cut-chip.cierre-chip.active{background:#16a34a;border-color:#16a34a;color:#fff;}
+    .cut-tag{color:#6fe0a0;background:#143222;}
+    .cut-notice{background:#3a2e10;border-color:#8a6a1a;color:#ffd98a;}
+    /* estilos en línea (fondos y textos claros) */
+    [style*="background:#fff;"],[style*="background:#fff\""]{background:var(--card)!important;}
+    [style*="background:#f4f7ff"],[style*="background:#f4f5ff"],[style*="background:#f8fafc"]{background:#1b2030!important;}
+    [style*="background:#e6e6ff"]{background:#1f2647!important;}
+    [style*="background:#e8faf0"]{background:#143222!important;}
+    [style*="background:#fff5d6"]{background:#3a2e10!important;}
+    [style*="background:#f0edff"]{background:#2a2250!important;}
+    [style*="background:#fde8ea"]{background:#3a1a1e!important;}
+    [style*="background:#d0d0f5"]{background:#2a3470!important;}
+    [style*="background:#d2f3e2"]{background:#1c4630!important;}
+    [style*="background:#ffe9a0"]{background:#5a4510!important;}
+    [style*="background:#e6d8ff"]{background:#3a2c70!important;}
+    [style*="background:#ddd0ff"]{background:#33286a!important;}
+    [style*="background:#f3f4f6"]{background:#2a3040!important;}
+    [style*="color:#0000B3"]{color:#9fb0ff!important;}
+    [style*="color:#1a7a45"],[style*="color:#1a8c48"]{color:#6fe0a0!important;}
+    [style*="color:#996600"],[style*="color:#a07000"],[style*="color:#7a5200"]{color:#ffcf66!important;}
+    [style*="color:#6a2fcf"]{color:#c3adff!important;}
+    [style*="color:#5a6275"],[style*="color:#4a4a4a"]{color:var(--muted)!important;}
+    [style*="color:#1a1a2e"]{color:var(--text)!important;}
+    [style*="solid #d0d7de"]{border-color:var(--border)!important;}
+    th[style*="border-bottom:1px solid"]{border-bottom-color:#3a4590!important;}
+    [style*="background:#0000B3"]{background:#6b7cff!important;}
+    [style*="border-left:4px solid #0000B3"]{border-left-color:#6b7cff!important;}
+    [style*="border-left:4px solid #6a2fcf"]{border-left-color:#9a6bff!important;}
   }
 </style>
 </head>
@@ -918,11 +986,31 @@ function getFiltered(){
 
 // ===================== CHARTS =====================
 let charts={};
+// Modo oscuro: adapta colores de las gráficas a la preferencia del dispositivo
+const DARKMQ=window.matchMedia('(prefers-color-scheme: dark)');
+const DK_MAP={'#0000b3':'#8fa0ff','#1a1a2e':'#e7eaf1','#eef0f3':'#2a3040','#e3ebfa':'#262c3d','#d0d7de':'#3a4254','#1a8c48':'#5fd48f','#a07000':'#ffc34d','#9a4cf5':'#b085ff'};
+function dkConv(v){
+  if(typeof v==='string'){return DK_MAP[v.toLowerCase()]||v;}
+  if(Array.isArray(v)){return v.map(dkConv);}
+  if(v&&typeof v==='object'){const o={};for(const k in v){o[k]=dkConv(v[k]);}return o;}
+  return v;
+}
+function dkOpt(o){
+  if(!DARKMQ.matches){return o;}
+  const r=dkConv(o);
+  const lbl='#aab3c5';
+  ['xAxis','yAxis'].forEach(a=>{if(!r[a])return;(Array.isArray(r[a])?r[a]:[r[a]]).forEach(x=>{x.axisLabel=Object.assign({color:lbl},x.axisLabel||{});});});
+  if(r.legend){(Array.isArray(r.legend)?r.legend:[r.legend]).forEach(l=>{l.textStyle=Object.assign({color:lbl},l.textStyle||{});});}
+  r.tooltip=Object.assign({backgroundColor:'#222838',borderColor:'#3a4254',textStyle:{color:'#e7eaf1'}},r.tooltip||{});
+  return r;
+}
+function dkWrap(c){const f=c.setOption.bind(c);c.setOption=(o,n)=>f(dkOpt(o),n);return c;}
+if(DARKMQ.addEventListener){DARKMQ.addEventListener('change',()=>{if(typeof applyFilters==='function')applyFilters();});}
 function initCharts(){
-  charts['t']=echarts.init(document.getElementById('chart-tendencia'));
-  charts['c']=echarts.init(document.getElementById('chart-contacto-tipo'));
-  charts['k']=echarts.init(document.getElementById('chart-cumplimiento'));
-  charts['kt']=echarts.init(document.getElementById('chart-cumplimiento-total'));
+  charts['t']=dkWrap(echarts.init(document.getElementById('chart-tendencia')));
+  charts['c']=dkWrap(echarts.init(document.getElementById('chart-contacto-tipo')));
+  charts['k']=dkWrap(echarts.init(document.getElementById('chart-cumplimiento')));
+  charts['kt']=dkWrap(echarts.init(document.getElementById('chart-cumplimiento-total')));
 }
 
 // Semáforo editable: ≤ umbral rojo → rojo · > umbral rojo y < umbral verde → amarillo · ≥ umbral verde → verde
@@ -1045,7 +1133,7 @@ function renderTendencia(data){
     },
     legend:{data:[nCons,nDist,nInd,nTot],bottom:0,textStyle:{fontSize:11}},
     grid:{left:'3%',right:'4%',bottom:'18%',top:'8%',containLabel:true},
-    xAxis:{type:'category',data:lbl,axisLabel:{fontSize:12,fontWeight:'bold',lineHeight:16}},
+    xAxis:{type:'category',data:lbl,axisLabel:{fontSize:window.innerWidth<700?10:12,fontWeight:'bold',lineHeight:16,interval:0}},
     yAxis:{type:'value',axisLabel:{fontSize:11},splitLine:{lineStyle:{color:'#eef0f3'}}},
     series:[
       {name:nCons,type:'bar',barMaxWidth:36,data:[conS1,conS2,conS3,conS4],
@@ -1073,8 +1161,8 @@ function renderContactoTipo(data){
   const te=data.reduce((s,r)=>s+r.teams,0);
   charts['c'].setOption({
     tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
-    grid:{left:'10%',right:'6%',top:'8%',bottom:'12%',containLabel:false},
-    xAxis:{type:'category',data:['WhatsApp',t('mail'),t('call'),'Teams'],axisLabel:{fontSize:11},axisTick:{show:false},axisLine:{lineStyle:{color:'#d0d7de'}}},
+    grid:{left:'2%',right:'4%',top:'8%',bottom:'12%',containLabel:true},
+    xAxis:{type:'category',data:['WhatsApp',t('mail'),t('call'),'Teams'],axisLabel:{fontSize:11,interval:0},axisTick:{show:false},axisLine:{lineStyle:{color:'#d0d7de'}}},
     yAxis:{type:'value',axisLabel:{fontSize:10},splitLine:{lineStyle:{color:'#eef0f3'}}},
     series:[{type:'bar',barMaxWidth:40,
       data:[{value:wa,itemStyle:{color:'#53CC80'}},{value:co,itemStyle:{color:'#0000B3'}},{value:ll,itemStyle:{color:'#FFB000'}},{value:te,itemStyle:{color:'#9A4CF5'}}],
