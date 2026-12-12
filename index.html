@@ -904,8 +904,15 @@ function onSemChange(which){
   const r=parseFloat(rEl.value);
   const g=parseFloat(gEl.value);
   const gap=SEM.green-SEM.red;
-  if(which==='red'&&!isNaN(r)){SEM.red=r;SEM.green=r+gap;gEl.value=SEM.green;}
-  else if(which==='green'&&!isNaN(g)){SEM.green=g;SEM.red=g-gap;rEl.value=SEM.red;}
+  if(which==='red'&&!isNaN(r)){
+    const newGreen=r+gap;
+    if(r>=SEM.green){rEl.value=SEM.red;return;}
+    SEM.red=r;SEM.green=newGreen;gEl.value=newGreen;
+  } else if(which==='green'&&!isNaN(g)){
+    const newRed=g-gap;
+    if(g<=SEM.red){gEl.value=SEM.green;return;}
+    SEM.green=g;SEM.red=newRed;rEl.value=newRed;
+  }
   updateSemRange();
   if(document.getElementById('comm-cons-body')){
     document.getElementById('comm-cons-body').innerHTML = COMM_HTML[LANG].cons;
