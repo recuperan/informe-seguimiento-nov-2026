@@ -310,7 +310,7 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
   var origMM=W.matchMedia.bind(W);
   var listeners=[], known=[];
 
-  function pref(){var v=null;try{v=localStorage.getItem(KEY);}catch(e){}return(v==='light'||v==='dark')?v:'system';}
+  function pref(){var v=null;try{v=localStorage.getItem(KEY);}catch(e){}return(v==='light'||v==='dark'||v==='system')?v:'light';}
   function isDark(){var p=pref();return p==='dark'||(p==='system'&&realMQ.matches);}
 
   /* matchMedia('(prefers-color-scheme: dark)') devuelve el tema efectivo (lo usan las graficas ECharts) */
@@ -400,7 +400,7 @@ body.compact .detail-extra{height:0!important;min-height:0!important;overflow:hi
   }
   function openMenu(o){menu.hidden=!o;btn.setAttribute('aria-expanded',o?'true':'false');}
   function setTheme(p){
-    try{if(p==='system'){localStorage.removeItem(KEY);}else{localStorage.setItem(KEY,p);}}catch(e){}
+    try{localStorage.setItem(KEY,p);}catch(e){}
     apply();notify();refreshUI();
   }
   function build(){
